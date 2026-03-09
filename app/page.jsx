@@ -327,7 +327,7 @@ export default function YoussefLandingPage() {
                 <main className="relative z-10 pt-32 pb-20">
 
                     {/* ===== HERO ===== */}
-                    <section className="flex flex-col items-center justify-center min-h-[90vh] px-6 max-w-7xl mx-auto text-center">
+                    <section className="flex flex-col items-center justify-center min-h-[90vh] px-6 max-w-7xl mx-auto text-center pb-32">
 
                         <div className="slide-up d1 inline-flex items-center gap-2.5 px-5 py-2 rounded-full glass-card mb-10 hover:scale-105 transition-transform">
                             <span className="relative flex h-2 w-2">
@@ -478,27 +478,127 @@ export default function YoussefLandingPage() {
 
                     {/* ===== HOW IT WORKS ===== */}
                     <section id="how-it-works" className="py-32 px-6 max-w-7xl mx-auto relative z-10">
-                        <div className="text-center max-w-2xl mx-auto mb-20">
-                            <div className="section-label mx-auto"><Layers className="w-3.5 h-3.5" /> How It Works</div>
-                            <h2 className="text-4xl md:text-5xl font-black text-slate-800 mb-5 leading-tight">Up and running<br />in minutes.</h2>
-                            <p className="text-lg text-slate-400 font-light">Three steps to unlock the full power of your messaging stack.</p>
+                        <div className="text-center max-w-2xl mx-auto mb-28">
+                            <div className="section-label mx-auto"><Layers className="w-3.5 h-3.5" /> Pipeline</div>
+                            <h2 className="text-4xl md:text-5xl font-black text-slate-800 mb-5 leading-tight">The anatomy of<br />a web event.</h2>
+                            <p className="text-lg text-slate-400 font-light">See exactly how a message goes from carrier to your database seamlessly.</p>
                         </div>
 
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
-                            {/* Connector */}
-                            <div className="hidden md:block absolute top-20 left-[16%] right-[16%] h-px z-0" style={{ background: "linear-gradient(90deg, transparent, rgba(116,136,115,0.3) 30%, rgba(116,136,115,0.3) 70%, transparent)" }} />
+                        <div className="max-w-5xl mx-auto relative">
+                            {/* Vertical Line Container */}
+                            <div className="absolute left-[39px] md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-transparent via-slate-200 to-transparent -translate-x-1/2 z-0 hidden sm:block" />
 
-                            {howItWorks.map((step, idx) => (
-                                <div key={idx} className="glass-card feature-card rounded-3xl p-10 text-center relative z-10 overflow-hidden group">
-                                    <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-700" style={{ background: "radial-gradient(circle at 50% 0%, rgba(116,136,115,0.06), transparent 70%)" }} />
-                                    <div className="step-num mb-3">{step.step}</div>
-                                    <div className="w-14 h-14 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-md group-hover:scale-110 transition-transform duration-500" style={{ background: "linear-gradient(135deg, #748873, #5f7261)", boxShadow: "0 0 25px rgba(116,136,115,0.25)" }}>
-                                        <step.icon className="w-6 h-6 text-white" />
+                            <div className="space-y-20 md:space-y-32">
+                                {/* Step 1 */}
+                                <div className="flex flex-col sm:flex-row items-start md:items-center justify-between gap-8 md:gap-12 relative group">
+                                    <div className="w-full sm:w-1/2 flex sm:justify-end text-left sm:text-right sm:pr-12 md:pr-20 relative z-10 pl-20 sm:pl-0">
+                                        {/* Mobile Timeline Node inside the content area for alignment */}
+                                        <div className="sm:hidden w-8 h-8 rounded-full bg-white border-[3px] border-[#748873] absolute left-6 top-2 shadow-[0_0_15px_rgba(116,136,115,0.4)] group-hover:scale-125 transition-transform duration-500" />
+
+                                        <div className="max-w-sm ml-auto">
+                                            <div className="text-[6rem] sm:text-[8rem] font-black text-slate-100 leading-none absolute -top-12 sm:-top-20 left-16 sm:left-auto sm:right-4 opacity-40 z-0 select-none transition-all duration-700 group-hover:text-[#748873]/10">01</div>
+                                            <div className="relative z-10 pt-2 sm:pt-0">
+                                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 sm:ml-auto shadow-lg group-hover:rotate-6 transition-transform duration-500" style={{ background: "linear-gradient(135deg, #748873, #5f7261)" }}>
+                                                    <Server className="w-5 h-5 text-white" />
+                                                </div>
+                                                <h3 className="text-2xl font-bold text-slate-800 mb-3">Connect Your SIMs</h3>
+                                                <p className="text-slate-500 leading-relaxed font-light">Add your MDN numbers to your account. We provision them securely and poll carriers automatically the second they are registered.</p>
+                                            </div>
+                                        </div>
                                     </div>
-                                    <h3 className="text-xl font-bold text-slate-800 mb-3">{step.title}</h3>
-                                    <p className="text-slate-400 leading-relaxed font-light text-sm">{step.desc}</p>
+
+                                    {/* Desktop Middle Dot */}
+                                    <div className="hidden sm:block absolute left-1/2 top-1/2 w-5 h-5 rounded-full bg-white border-[4px] border-[#748873] -translate-x-1/2 -translate-y-1/2 z-20 shadow-[0_0_20px_rgba(116,136,115,0.4)] group-hover:scale-[1.3] transition-transform duration-500" />
+
+                                    <div className="w-full sm:w-1/2 sm:pl-12 md:pl-20 pl-20 sm:pl-0">
+                                        <div className="glass-card p-6 rounded-3xl transform group-hover:-translate-y-2 transition-transform duration-500 w-full max-w-[320px]">
+                                            <div className="flex items-center gap-3 mb-4 border-b border-slate-100 pb-4">
+                                                <div className="w-9 h-9 rounded-full bg-[#748873]/10 flex items-center justify-center"><Activity className="w-4 h-4 text-[#748873]" /></div>
+                                                <div>
+                                                    <div className="text-sm font-bold text-slate-800">+1 (415) 555-0192</div>
+                                                    <div className="text-[10px] text-green-500 font-bold uppercase tracking-widest flex items-center gap-1.5 mt-0.5">
+                                                        <span className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" /> Active
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div className="space-y-3">
+                                                <div className="h-2 w-full bg-slate-100 rounded-full overflow-hidden"><div className="h-full w-3/4 bg-[#748873] opacity-60" /></div>
+                                                <div className="h-2 w-1/2 bg-slate-100 rounded-full" />
+                                            </div>
+                                        </div>
+                                    </div>
                                 </div>
-                            ))}
+
+                                {/* Step 2 */}
+                                <div className="flex flex-col sm:flex-row-reverse items-start md:items-center justify-between gap-8 md:gap-12 relative group">
+                                    <div className="w-full sm:w-1/2 flex sm:justify-start text-left sm:pl-12 md:pl-20 relative z-10 pl-20 sm:pl-0">
+                                        {/* Mobile Timeline Node inside the content area for alignment */}
+                                        <div className="sm:hidden w-8 h-8 rounded-full bg-white border-[3px] border-[#5865F2] absolute left-6 top-2 shadow-[0_0_15px_rgba(88,101,242,0.4)] group-hover:scale-125 transition-transform duration-500" />
+
+                                        <div className="max-w-sm relative">
+                                            <div className="text-[6rem] sm:text-[8rem] font-black text-slate-100 leading-none absolute -top-12 sm:-top-20 left-16 sm:-left-4 opacity-40 z-0 select-none transition-all duration-700 group-hover:text-[#5865F2]/10">02</div>
+                                            <div className="relative z-10 pt-2 sm:pt-0">
+                                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 shadow-lg group-hover:-rotate-6 transition-transform duration-500" style={{ background: "linear-gradient(135deg, #5865F2, #4752c4)" }}>
+                                                    <Webhook className="w-5 h-5 text-white" />
+                                                </div>
+                                                <h3 className="text-2xl font-bold text-slate-800 mb-3">Configure Webhooks</h3>
+                                                <p className="text-slate-500 leading-relaxed font-light">Point a Discord channel or any custom URL at our webhook endpoint. Setup takes under 60 seconds with zero coding required.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div className="hidden sm:block absolute left-1/2 top-1/2 w-5 h-5 rounded-full bg-white border-[4px] border-[#5865F2] -translate-x-1/2 -translate-y-1/2 z-20 shadow-[0_0_20px_rgba(88,101,242,0.4)] group-hover:scale-[1.3] transition-transform duration-500" />
+
+                                    <div className="w-full sm:w-1/2 sm:pr-12 md:pr-20 pl-20 sm:pl-0 flex sm:justify-end">
+                                        <div className="glass-card p-4 sm:p-6 rounded-3xl transform group-hover:-translate-y-2 transition-transform duration-500 w-full max-w-[320px]" style={{ border: "1px solid rgba(88,101,242,0.15)" }}>
+                                            <div className="bg-[#1e1e20] p-4 rounded-2xl font-mono text-[10px] sm:text-[11px] text-[#aabda8] shadow-inner overflow-hidden">
+                                                <div className="flex gap-2 mb-3">
+                                                    <span className="w-2.5 h-2.5 rounded-full bg-[#EF4444]" /><span className="w-2.5 h-2.5 rounded-full bg-[#F59E0B]" /><span className="w-2.5 h-2.5 rounded-full bg-[#10B981]" />
+                                                </div>
+                                                <span className="text-[#5865F2] font-bold">POST</span> <span className="text-slate-300">/api/webhooks/v1</span><br />
+                                                <span className="text-slate-500 mt-2 block opacity-80">{'{\n  "embeds": [{\n    "title": "New OTP",\n    "color": 5814783\n  }]\n}'}</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                {/* Step 3 */}
+                                <div className="flex flex-col sm:flex-row items-start md:items-center justify-between gap-8 md:gap-12 relative group">
+                                    <div className="w-full sm:w-1/2 flex sm:justify-end text-left sm:text-right sm:pr-12 md:pr-20 relative z-10 pl-20 sm:pl-0">
+                                        {/* Mobile Timeline Node inside the content area for alignment */}
+                                        <div className="sm:hidden w-8 h-8 rounded-full bg-white border-[3px] border-[#10B981] absolute left-6 top-2 shadow-[0_0_15px_rgba(16,185,129,0.4)] group-hover:scale-125 transition-transform duration-500" />
+
+                                        <div className="max-w-sm ml-auto relative">
+                                            <div className="text-[6rem] sm:text-[8rem] font-black text-slate-100 leading-none absolute -top-12 sm:-top-20 left-16 sm:left-auto sm:right-4 opacity-40 z-0 select-none transition-all duration-700 group-hover:text-[#10B981]/10">03</div>
+                                            <div className="relative z-10 pt-2 sm:pt-0">
+                                                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 sm:ml-auto shadow-lg group-hover:rotate-6 transition-transform duration-500" style={{ background: "linear-gradient(135deg, #10B981, #059669)" }}>
+                                                    <Zap className="w-5 h-5 text-white" />
+                                                </div>
+                                                <h3 className="text-2xl font-bold text-slate-800 mb-3">Extract & Automate</h3>
+                                                <p className="text-slate-500 leading-relaxed font-light">Pull precise OTPs in real time via our REST API. We auto-filter spam and extract codes using confidence scoring logic.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div className="hidden sm:block absolute left-1/2 top-1/2 w-5 h-5 rounded-full bg-white border-[4px] border-[#10B981] -translate-x-1/2 -translate-y-1/2 z-20 shadow-[0_0_20px_rgba(16,185,129,0.4)] group-hover:scale-[1.3] transition-transform duration-500" />
+
+                                    <div className="w-full sm:w-1/2 sm:pl-12 md:pl-20 pl-20 sm:pl-0">
+                                        <div className="glass-card p-5 sm:p-6 rounded-3xl transform group-hover:-translate-y-2 transition-transform duration-500 bg-gradient-to-br from-[#10B981]/5 to-white w-full max-w-[320px]" style={{ border: "1px solid rgba(16,185,129,0.15)" }}>
+                                            <div className="flex items-center gap-4">
+                                                <div className="w-12 h-12 rounded-2xl bg-[#10B981]/10 flex items-center justify-center shrink-0">
+                                                    <MessageSquare className="w-5 h-5 text-[#10B981]" />
+                                                </div>
+                                                <div>
+                                                    <div className="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1">Ticketmaster</div>
+                                                    <div className="text-sm font-medium text-slate-700 font-mono">
+                                                        Code: <span className="px-2 py-0.5 bg-[#10B981]/20 text-[#059669] font-bold rounded">TSWIFT24</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </section>
 
@@ -510,17 +610,110 @@ export default function YoussefLandingPage() {
                             <p className="text-lg text-slate-400 font-light leading-relaxed">A full-stack SMS platform engineered for enormous throughput while remaining blazing fast.</p>
                         </div>
 
-                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-                            {features.map((feature, idx) => (
-                                <div key={idx} className="glass-card feature-card p-8 rounded-3xl relative overflow-hidden group">
-                                    <div className="absolute -top-10 -right-10 w-36 h-36 rounded-full blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" style={{ background: "radial-gradient(circle, rgba(116,136,115,0.12), transparent)" }} />
-                                    <div className="w-14 h-14 rounded-2xl flex items-center justify-center mb-7 group-hover:scale-110 transition-all duration-500" style={{ background: "rgba(116,136,115,0.08)", border: "1px solid rgba(116,136,115,0.15)" }}>
-                                        <feature.icon className="w-6 h-6 text-[#748873] group-hover:text-[#5f7261] transition-colors duration-500" />
+                        {/* Bento Grid */}
+                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-5 auto-rows-[minmax(180px,auto)]">
+
+                            {/* Card 1 — Unified Dashboard (large, spans 7 cols) */}
+                            <div className="lg:col-span-7 glass-card feature-card rounded-3xl p-10 relative overflow-hidden group" style={{ background: "linear-gradient(135deg, rgba(116,136,115,0.06), rgba(255,255,255,0.95))" }}>
+                                <div className="absolute -top-20 -right-20 w-60 h-60 rounded-full blur-[80px] opacity-0 group-hover:opacity-100 transition-opacity duration-700" style={{ background: "rgba(116,136,115,0.15)" }} />
+                                <div className="absolute bottom-0 right-0 w-48 h-48 rounded-tl-[4rem] opacity-[0.03] pointer-events-none" style={{ background: "linear-gradient(135deg, #748873, transparent)" }} />
+                                <div className="flex items-start gap-6">
+                                    <div className="w-16 h-16 rounded-2xl flex items-center justify-center shrink-0 group-hover:scale-110 transition-all duration-500 shadow-lg" style={{ background: "linear-gradient(135deg, #748873, #5f7261)", boxShadow: "0 0 30px rgba(116,136,115,0.25)" }}>
+                                        <MessageSquare className="w-7 h-7 text-white" />
                                     </div>
-                                    <h3 className="text-lg font-bold text-slate-800 mb-3">{feature.title}</h3>
+                                    <div className="flex-1">
+                                        <h3 className="text-xl font-bold text-slate-800 mb-2">{features[0].title}</h3>
+                                        <p className="text-slate-400 leading-relaxed text-sm font-light max-w-md">{features[0].desc}</p>
+                                        <div className="mt-5 flex items-center gap-3">
+                                            <div className="flex -space-x-2">
+                                                {[0, 1, 2].map(i => (
+                                                    <div key={i} className="w-8 h-8 rounded-full border-2 border-white flex items-center justify-center text-[10px] font-bold text-white" style={{ background: `hsl(${140 + i * 15}, 20%, ${45 + i * 8}%)` }}>
+                                                        {['S', 'M', 'A'][i]}
+                                                    </div>
+                                                ))}
+                                            </div>
+                                            <span className="text-xs text-slate-400 font-medium">3 active lines</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            {/* Card 2 — Multi-SIM Management (spans 5 cols) */}
+                            <div className="lg:col-span-5 glass-card feature-card rounded-3xl p-10 relative overflow-hidden group">
+                                <div className="absolute -bottom-10 -right-10 w-40 h-40 rounded-full blur-[60px] opacity-0 group-hover:opacity-100 transition-opacity duration-700" style={{ background: "rgba(116,136,115,0.12)" }} />
+                                <div className="w-14 h-14 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-all duration-500" style={{ background: "rgba(116,136,115,0.08)", border: "1px solid rgba(116,136,115,0.15)" }}>
+                                    <Server className="w-6 h-6 text-[#748873]" />
+                                </div>
+                                <h3 className="text-xl font-bold text-slate-800 mb-2">{features[1].title}</h3>
+                                <p className="text-slate-400 leading-relaxed text-sm font-light">{features[1].desc}</p>
+                                <div className="mt-5 flex gap-2">
+                                    {['+1 212', '+1 310', '+1 415'].map((num, i) => (
+                                        <span key={i} className="px-3 py-1.5 rounded-lg text-[11px] font-mono font-semibold text-[#748873]" style={{ background: "rgba(116,136,115,0.08)", border: "1px solid rgba(116,136,115,0.12)" }}>{num}</span>
+                                    ))}
+                                </div>
+                            </div>
+
+                            {/* Card 3 — Discord Integration (spans 5 cols, accent card) */}
+                            <div className="lg:col-span-5 rounded-3xl p-10 relative overflow-hidden group feature-card" style={{ background: "linear-gradient(135deg, #5865F2, #4752c4)", border: "1px solid rgba(255,255,255,0.1)" }}>
+                                <div className="absolute top-0 right-0 w-40 h-40 rounded-full blur-[60px] pointer-events-none" style={{ background: "rgba(255,255,255,0.1)" }} />
+                                <div className="w-14 h-14 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-all duration-500" style={{ background: "rgba(255,255,255,0.15)", border: "1px solid rgba(255,255,255,0.2)", backdropFilter: "blur(8px)" }}>
+                                    <Webhook className="w-6 h-6 text-white" />
+                                </div>
+                                <h3 className="text-xl font-bold text-white mb-2">{features[2].title}</h3>
+                                <p className="text-white/70 leading-relaxed text-sm font-light">{features[2].desc}</p>
+                                <div className="mt-5 flex items-center gap-2 text-white/60 text-xs font-mono">
+                                    <span className="w-1.5 h-1.5 bg-green-400 rounded-full animate-pulse" />
+                                    Webhook active → #sms-logs
+                                </div>
+                            </div>
+
+                            {/* Card 4 — Advanced OTP Parsing (spans 7 cols) */}
+                            <div className="lg:col-span-7 glass-card feature-card rounded-3xl p-10 relative overflow-hidden group" style={{ background: "linear-gradient(135deg, rgba(95,114,97,0.04), rgba(255,255,255,0.95))" }}>
+                                <div className="absolute -top-16 -left-16 w-48 h-48 rounded-full blur-[80px] opacity-0 group-hover:opacity-100 transition-opacity duration-700" style={{ background: "rgba(116,136,115,0.12)" }} />
+                                <div className="flex items-start gap-6">
+                                    <div className="w-14 h-14 rounded-2xl flex items-center justify-center shrink-0 group-hover:scale-110 transition-all duration-500" style={{ background: "rgba(116,136,115,0.08)", border: "1px solid rgba(116,136,115,0.15)" }}>
+                                        <Zap className="w-6 h-6 text-[#748873]" />
+                                    </div>
+                                    <div className="flex-1">
+                                        <h3 className="text-xl font-bold text-slate-800 mb-2">{features[3].title}</h3>
+                                        <p className="text-slate-400 leading-relaxed text-sm font-light max-w-lg">{features[3].desc}</p>
+                                        <div className="mt-5 flex items-center gap-4">
+                                            <div className="px-3 py-2 rounded-xl font-mono text-sm" style={{ background: "rgba(116,136,115,0.06)", border: "1px solid rgba(116,136,115,0.12)" }}>
+                                                <span className="text-slate-400">code:</span> <span className="text-[#5f7261] font-bold">X9F2M1</span>
+                                            </div>
+                                            <div className="flex items-center gap-1.5">
+                                                <div className="w-20 h-2 rounded-full overflow-hidden" style={{ background: "rgba(116,136,115,0.1)" }}>
+                                                    <div className="h-full w-[98%] rounded-full" style={{ background: "linear-gradient(90deg, #748873, #5f7261)" }} />
+                                                </div>
+                                                <span className="text-xs font-bold text-[#748873]">98%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            {/* Cards 5-9 — Compact row (each spans 4 cols → 3 per row on lg, or fill 2.4 each) */}
+                            {features.slice(4).map((feature, idx) => (
+                                <div key={idx + 4} className="lg:col-span-4 md:col-span-1 glass-card feature-card rounded-3xl p-8 relative overflow-hidden group">
+                                    <div className="absolute -top-8 -right-8 w-28 h-28 rounded-full blur-[50px] opacity-0 group-hover:opacity-100 transition-opacity duration-700" style={{ background: "rgba(116,136,115,0.1)" }} />
+                                    <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 group-hover:scale-110 transition-all duration-500" style={{ background: "rgba(116,136,115,0.08)", border: "1px solid rgba(116,136,115,0.15)" }}>
+                                        <feature.icon className="w-5 h-5 text-[#748873] group-hover:text-[#5f7261] transition-colors duration-500" />
+                                    </div>
+                                    <h3 className="text-base font-bold text-slate-800 mb-2">{feature.title}</h3>
                                     <p className="text-slate-400 leading-relaxed text-sm font-light">{feature.desc}</p>
                                 </div>
                             ))}
+
+                            {/* Accent strip — full width */}
+                            <div className="lg:col-span-12 rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4" style={{ background: "linear-gradient(135deg, rgba(116,136,115,0.06), rgba(116,136,115,0.02))", border: "1px solid rgba(116,136,115,0.1)" }}>
+                                <div className="flex items-center gap-3">
+                                    <Sparkles className="w-5 h-5 text-[#748873]" />
+                                    <span className="text-sm font-medium text-slate-600">All features included in every plan — no hidden upgrades.</span>
+                                </div>
+                                <Link href="/signup" className="text-sm font-bold text-[#748873] hover:text-[#5f7261] transition-colors flex items-center gap-1 group/link">
+                                    Get started free <ArrowRight className="w-4 h-4 group-hover/link:translate-x-1 transition-transform" />
+                                </Link>
+                            </div>
                         </div>
                     </section>
 
@@ -614,69 +807,77 @@ export default function YoussefLandingPage() {
                             <p className="text-lg text-slate-400 font-light">Choose your preferred method. All transactions are secured with enterprise-grade encryption.</p>
                         </div>
 
-                        {/* Payment cards grid */}
-                        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 mb-10">
+                        {/* Payment cards grid — 6 items */}
+                        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 mb-10">
 
                             {/* PayPal */}
-                            <div className="glass-card feature-card rounded-2xl p-6 flex flex-col items-center justify-center gap-3 group min-h-[110px]">
-                                <svg viewBox="0 0 124 33" className="h-7 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M46.2 7.3h-8.1c-.6 0-1 .4-1.1.9l-3.3 20.7c-.1.4.3.8.7.8h3.9c.6 0 1-.4 1.1-.9l.9-5.6c.1-.5.5-.9 1.1-.9h2.6c5.3 0 8.4-2.6 9.2-7.7.4-2.2 0-4-1-5.2-1.1-1.4-3.2-2.1-6-2.1zm.9 7.6c-.4 2.8-2.6 2.8-4.7 2.8h-1.2l.8-5.2c.1-.3.3-.5.6-.5h.6c1.4 0 2.8 0 3.5.8.4.5.5 1.2.4 2.1z" fill="#009cde" />
-                                    <path d="M70.3 14.8h-3.9c-.3 0-.6.2-.6.5l-.2 1-.3-.4c-.8-1.2-2.7-1.6-4.6-1.6-4.3 0-8 3.3-8.7 7.9-.4 2.3.2 4.5 1.4 6 1.2 1.4 2.9 2 5 2 3.5 0 5.4-2.2 5.4-2.2l-.2 1c-.1.4.2.8.7.8h3.5c.6 0 1-.4 1.1-.9l2.1-13.3c.1-.5-.2-.8-.7-.8zm-5.4 7.7c-.4 2.2-2.1 3.7-4.4 3.7-1.1 0-2-.4-2.6-1.1-.6-.7-.8-1.7-.6-2.8.4-2.2 2.2-3.7 4.3-3.7 1.1 0 2 .4 2.6 1.1.7.7.9 1.7.7 2.8z" fill="#009cde" />
-                                    <path d="M92.8 14.8h-3.9c-.4 0-.7.2-.9.5l-5.4 7.9-2.3-7.6c-.1-.5-.6-.8-1-.8h-3.8c-.5 0-.8.5-.6.9l4.3 12.7-4.1 5.8c-.3.5 0 1.1.6 1.1h3.9c.4 0 .7-.2.9-.5l13.1-18.9c.4-.5 0-1.1-.8-1.1z" fill="#003087" />
-                                    <path d="M103.7 7.3h-8.1c-.6 0-1 .4-1.1.9L91.2 29c-.1.4.3.8.7.8h4.1c.4 0 .7-.3.8-.7l.9-5.8c.1-.5.5-.9 1.1-.9h2.6c5.3 0 8.4-2.6 9.2-7.7.4-2.2 0-4-1-5.2-1.2-1.4-3.2-2.1-5.9-2.1v-.1zm.9 7.6c-.4 2.8-2.6 2.8-4.7 2.8h-1.2l.8-5.2c.1-.3.3-.5.6-.5h.6c1.4 0 2.8 0 3.5.8.4.5.5 1.2.4 2.1z" fill="#003087" />
-                                    <path d="M127.8 14.8h-3.9c-.3 0-.6.2-.6.5l-.2 1-.3-.4c-.8-1.2-2.7-1.6-4.6-1.6-4.3 0-8 3.3-8.7 7.9-.4 2.3.2 4.5 1.4 6 1.2 1.4 2.9 2 5 2 3.5 0 5.4-2.2 5.4-2.2l-.2 1c-.1.4.2.8.7.8h3.5c.6 0 1-.4 1.1-.9l2.1-13.3c.1-.5-.2-.8-.7-.8zm-5.4 7.7c-.4 2.2-2.1 3.7-4.4 3.7-1.1 0-2-.4-2.6-1.1-.6-.7-.8-1.7-.6-2.8.4-2.2 2.2-3.7 4.3-3.7 1.1 0 2 .4 2.6 1.1.7.7.9 1.7.7 2.8z" fill="#003087" />
+                            <div className="glass-card feature-card rounded-2xl p-5 flex flex-col items-center justify-center gap-3 group min-h-[110px]">
+                                <svg viewBox="0 0 101 32" className="w-full max-w-[80px] h-auto" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12.237 2.4H4.437c-.536 0-.992.39-1.076.918L.584 22.376c-.063.403.248.766.658.766h3.636c.536 0 .992-.39 1.076-.918l.795-5.043c.084-.528.54-.918 1.076-.918h2.48c5.168 0 8.15-2.502 8.93-7.458.352-2.168.014-3.872-.997-5.065C17.125 2.58 14.992 2.4 12.237 2.4z" fill="#009cde" />
+                                    <path d="M13.705 10.116c-.43 2.823-2.584 2.823-4.667 2.823H7.888l.832-5.269c.05-.316.324-.55.644-.55h.536c1.42 0 2.76 0 3.451.808.413.483.54 1.2.354 2.188z" fill="#009cde" />
+                                    <path d="M35.08 10.016h-3.648c-.32 0-.594.234-.644.55l-.16 1.02-.255-.37c-.79-1.147-2.55-1.53-4.309-1.53-4.03 0-7.474 3.053-8.144 7.334-.349 2.134.146 4.175 1.358 5.598 1.113 1.308 2.703 1.852 4.596 1.852 3.252 0 5.054-2.09 5.054-2.09l-.163 1.013c-.063.402.248.766.658.766h3.284c.536 0 .992-.39 1.076-.918l1.97-12.459c.063-.403-.248-.766-.658-.766z" fill="#009cde" />
+                                    <path d="M30.45 17.142c-.352 2.087-2.007 3.49-4.122 3.49-1.063 0-1.913-.342-2.456-.988-.538-.641-.741-1.554-.572-2.57.327-2.07 2.009-3.516 4.091-3.516 1.04 0 1.884.345 2.437 1 .558.66.778 1.578.622 2.584z" fill="#009cde" />
+                                    <path d="M55.456 10.016h-3.666c-.36 0-.696.176-.9.472l-5.192 7.647-2.2-7.35c-.138-.46-.562-.77-1.04-.77h-3.602c-.45 0-.764.442-.622.867l4.148 12.173-3.903 5.51c-.308.434.02 1.032.54 1.032h3.66c.357 0 .69-.173.895-.464l12.522-18.09c.302-.436-.028-1.027-.542-1.027z" fill="#003087" />
+                                    <path d="M67.745 2.4h-7.8c-.536 0-.992.39-1.076.918L56.09 22.376c-.063.403.248.766.658.766h3.853c.375 0 .694-.274.752-.644l.833-5.317c.084-.528.54-.918 1.076-.918h2.48c5.168 0 8.15-2.502 8.93-7.458.352-2.168.015-3.872-.997-5.065C72.563 2.58 70.5 2.4 67.745 2.4z" fill="#003087" />
+                                    <path d="M69.213 10.116c-.43 2.823-2.584 2.823-4.667 2.823h-1.15l.832-5.269c.05-.316.324-.55.644-.55h.536c1.42 0 2.76 0 3.451.808.413.483.54 1.2.354 2.188z" fill="#003087" />
+                                    <path d="M90.588 10.016H86.94c-.32 0-.594.234-.644.55l-.16 1.02-.255-.37c-.79-1.147-2.55-1.53-4.309-1.53-4.03 0-7.474 3.053-8.144 7.334-.349 2.134.146 4.175 1.358 5.598 1.113 1.308 2.703 1.852 4.596 1.852 3.252 0 5.054-2.09 5.054-2.09l-.163 1.013c-.063.402.248.766.658.766h3.284c.536 0 .992-.39 1.076-.918l1.97-12.459c.063-.403-.248-.766-.658-.766z" fill="#003087" />
+                                    <path d="M85.958 17.142c-.352 2.087-2.008 3.49-4.122 3.49-1.063 0-1.913-.342-2.457-.988-.537-.641-.74-1.554-.571-2.57.327-2.07 2.009-3.516 4.09-3.516 1.04 0 1.885.345 2.438 1 .558.66.778 1.578.622 2.584z" fill="#003087" />
+                                    <path d="M93.17 2.88l-2.827 17.99c-.063.403.248.766.658.766h3.14c.537 0 .993-.39 1.077-.918L98.003 3.66c.063-.403-.248-.766-.658-.766H94.01c-.32 0-.594.234-.644.55z" fill="#003087" />
                                 </svg>
-                                <span className="text-xs font-semibold text-slate-400 uppercase tracking-widest">PayPal</span>
+                                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">PayPal</span>
                             </div>
 
                             {/* Apple Pay */}
-                            <div className="glass-card feature-card rounded-2xl p-6 flex flex-col items-center justify-center gap-3 group min-h-[110px]">
-                                <svg viewBox="0 0 50 21" className="h-8 w-auto" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M9.5 2.9c-.8 1-.2 2-.2 2s-1.1.1-1.9-.9c-.8-1-.3-2.1-.3-2.1s1.1-.1 2.4 1zm-2.3 2.5c-.5 0-1.4-.5-2.2-.5-1.1 0-2.2.6-2.8 1.6C1.4 7.9 2 10.2 2.9 12c.6 1.1 1.5 2.4 2.6 2.4.9 0 1.3-.6 2.4-.6 1.1 0 1.4.6 2.4.6 1.1 0 1.9-1.2 2.6-2.3.4-.7.8-1.5 1-2.2C11.6 9.5 10 8.5 10 6.9c0-1.4 1.1-2.1 1.2-2.2-.7-1-1.7-1.2-2-1.3-.9-.1-1.7.4-2 .5-.1 0-.7-.5-2-.5z" fill="#1a1a1a" />
-                                    <path d="M16.7 2.3V14h1.8v-4h2.5c2.3 0 3.9-1.6 3.9-3.8s-1.6-3.9-3.8-3.9h-4.4zm1.8 1.6h2.1c1.6 0 2.5.9 2.5 2.3 0 1.4-1 2.3-2.5 2.3h-2.1V3.9zm10.1 10.3c1.1 0 2.2-.6 2.7-1.5h.1v1.4h1.7V8.3c0-1.7-1.4-2.9-3.5-2.9-2 0-3.4 1.2-3.5 2.8h1.7c.1-.8.8-1.3 1.8-1.3 1.1 0 1.8.5 1.8 1.5v.6l-2.3.1c-2.2.1-3.4 1-3.4 2.6 0 1.6 1.2 2.5 2.9 2.5zm.5-1.4c-1 0-1.6-.5-1.6-1.2 0-.8.6-1.2 1.9-1.3l2.1-.1v.7c0 1.1-1 1.9-2.4 1.9zm7.4 4.6c1.7 0 2.5-.6 3.2-2.5L43 5.5h-1.9l-2.1 6.5h-.1L36.9 5.5h-1.9l2.9 8-.2.5c-.3.9-.8 1.2-1.7 1.2h-.5v1.5l.8.1z" fill="#1a1a1a" />
-                                </svg>
-                                <span className="text-xs font-semibold text-slate-400 uppercase tracking-widest">Apple Pay</span>
+                            <div className="glass-card feature-card rounded-2xl p-5 flex flex-col items-center justify-center gap-3 group min-h-[110px]">
+                                <div className="flex items-center gap-2">
+                                    <svg viewBox="0 0 24 24" className="w-7 h-7" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" fill="#000" />
+                                    </svg>
+                                    <span className="text-xl font-semibold text-black tracking-tight">Pay</span>
+                                </div>
+                                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Apple Pay</span>
                             </div>
 
                             {/* Stripe */}
-                            <div className="glass-card feature-card rounded-2xl p-6 flex flex-col items-center justify-center gap-3 group min-h-[110px]">
-                                <svg viewBox="0 0 60 25" className="h-8 w-auto" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M59.6 13c0-4.3-2.1-7.7-6.1-7.7-4 0-6.5 3.4-6.5 7.6 0 5 2.8 7.6 6.9 7.6 2 0 3.5-.5 4.6-1.1v-3.3c-1.1.6-2.4.9-4 .9-1.6 0-3-.6-3.2-2.5h8.2c0-.2.1-1 .1-1.5zm-8.3-1.6c0-1.8 1.1-2.6 2.2-2.6 1 0 2 .8 2 2.6h-4.2zM41.2 5.3c-1.6 0-2.6.7-3.2 1.3l-.2-1H34v19.8l4.2-1v-4.8c.6.4 1.4 1 2.9 1 3 0 5.7-2.4 5.7-7.7-.1-4.9-2.8-7.6-5.6-7.6zm-1 11.6c-1 0-1.5-.3-1.9-.8V9.7c.4-.5 1-.8 1.9-.8 1.4 0 2.4 1.6 2.4 4-.1 2.5-1 4-2.4 4zM28.9 4l4.2-1V0l-4.2 1v3zM28.9 5.6h4.2V20h-4.2V5.6zM23.8 6.7l-.3-1.1h-3.6V20h4.2v-9.6c1-1.3 2.7-1.1 3.2-.9V5.6c-.5-.2-2.5-.5-3.5 1.1zM15.7 2.4l-4.1 1-.1 12.4c0 2.3 1.7 3.9 4 3.9 1.3 0 2.2-.2 2.7-.5v-3.4c-.5.2-2.9.9-2.9-1.4V9h2.9V5.6h-2.9l.4-3.2zM4.4 9.5c0-.7.5-1 1.4-1 1.3 0 2.9.4 4.1 1.1V5.8C8.7 5.3 7.3 5 5.8 5 2.3 5 0 6.8 0 9.8c0 4.7 6.4 3.9 6.4 5.9 0 .8-.7 1.1-1.7 1.1-1.5 0-3.3-.6-4.7-1.4v3.8c1.6.7 3.2 1 4.7 1 3.6 0 6-1.8 6-4.8-.1-5-6.3-4.1-6.3-5.9z" fill="#6772e5" />
+                            <div className="glass-card feature-card rounded-2xl p-5 flex flex-col items-center justify-center gap-3 group min-h-[110px]">
+                                <svg viewBox="0 0 468 222.5" className="w-full max-w-[65px] h-auto" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M414 113.4c0-25.6-12.4-45.8-36.1-45.8-23.8 0-38.2 20.2-38.2 45.6 0 30.1 17 45.3 41.4 45.3 11.9 0 20.9-2.7 27.7-6.5v-20c-6.8 3.4-14.6 5.5-24.5 5.5-9.7 0-18.3-3.4-19.4-15.2h48.9c0-1.3.2-6.5.2-8.9zm-49.4-9.5c0-11.3 6.9-16 13.2-16 6.1 0 12.6 4.7 12.6 16h-25.8zM301.1 67.6c-9.8 0-16.1 4.6-19.6 7.8l-1.3-6.2h-22v116.6l25-5.3.1-28.3c3.6 2.6 8.9 6.3 17.7 6.3 17.9 0 34.2-14.4 34.2-46.1-.1-29-16.6-44.8-34.1-44.8zm-6 68.9c-5.9 0-9.4-2.1-11.8-4.7l-.1-37.1c2.6-2.9 6.2-4.9 11.9-4.9 9.1 0 15.4 10.2 15.4 23.3 0 13.4-6.2 23.4-15.4 23.4zM223.8 61.7l25.1-5.4V36l-25.1 5.3zM223.8 69.3h25.1v87.5h-25.1zM196.9 76.7l-1.6-7.4h-21.6v87.5h25V97.5c5.9-7.7 15.9-6.3 19-5.2v-23c-3.2-1.2-14.9-3.4-20.8 7.4zM146.9 47.6l-24.4 5.2-.1 80.1c0 14.8 11.1 25.7 25.9 25.7 8.2 0 14.2-1.5 17.5-3.3V135c-3.2 1.3-19 5.9-19-8.9V90.6h19V69.3h-19l.1-21.7zM79.3 94.7c0-3.9 3.2-5.4 8.5-5.4 7.6 0 17.2 2.3 24.8 6.4V72.2c-8.3-3.3-16.5-4.6-24.8-4.6C67.5 67.6 52 78.8 52 97.4c0 29 39.8 24.3 39.8 36.8 0 4.6-4 6.1-9.6 6.1-8.3 0-18.9-3.4-27.3-8v23.8c9.3 4 18.7 5.7 27.3 5.7 20.8 0 35.1-10.3 35.1-28.2-.1-31.3-40-25.7-40-37.9z" fill="#635bff" />
                                 </svg>
-                                <span className="text-xs font-semibold text-slate-400 uppercase tracking-widest">Stripe</span>
-                            </div>
-
-                            {/* Venmo */}
-                            <div className="glass-card feature-card rounded-2xl p-6 flex flex-col items-center justify-center gap-3 group min-h-[110px]">
-                                <svg viewBox="0 0 90 24" className="h-7 w-auto" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M18.5 1c.7 1.2 1 2.5 1 4 0 5-4.3 11.5-7.8 16H4.5L1 1.8l6.6-.6 1.8 14.5C11.2 12.4 13 7 13 3.8c0-1.5-.3-2.5-.7-3.3L18.5 1z" fill="#3d95ce" />
-                                    <path d="M33.8 10.3c0-1.2-.7-1.8-1.7-1.8-1.3 0-2.6 1-3.1 3.2l-.1.6h3.8c.1-.5.1-.9.1-1.3v-.7zm3.7 2.1c0 .4 0 .9-.1 1.4h-7.5c0 .2-.1.4-.1.6 0 1.5.9 2.2 2.4 2.2 1.2 0 2.4-.4 3.4-1.1l1.5 3c-1.5 1.1-3.4 1.7-5.4 1.7-4.1 0-6.3-2.3-6.3-5.8 0-4.4 2.8-8.4 7.4-8.4 3.5 0 5.5 2 5.5 5.2l-.8 1.2zM55.7 6c1.8 0 3.2.8 4 2l.3-1.7h5l-2.3 13.3h-5l.3-1.6c-1.1 1.2-2.7 1.9-4.5 1.9-3.5 0-5.6-2.4-5.6-6 0-4.4 2.9-7.9 7.8-7.9zm-1.1 9.2c1.5 0 2.6-.9 3.1-2.5l.1-.7c.1-.4.1-.7.1-1 0-1.2-.7-1.9-1.9-1.9-1.8 0-3 1.4-3 3.3 0 1.5.7 2.8 1.6 2.8zM71.6 6c1.9 0 3.6.7 4.6 2.2C77.4 7 79.1 6 81.1 6c3.2 0 5 1.9 5 5v9.6h-5.2V12c0-1.3-.6-2-1.7-2-1 0-1.8.7-2.2 2l-.1.5v8.1h-5.2V12c0-1.3-.6-2-1.7-2-1 0-1.8.7-2.2 2l-.1.5v8.1h-5.2V6.3h5l-.2 1.7C68.4 6.8 69.9 6 71.6 6z" fill="#3d95ce" />
-                                </svg>
-                                <span className="text-xs font-semibold text-slate-400 uppercase tracking-widest">Venmo</span>
+                                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Stripe</span>
                             </div>
 
                             {/* Zelle */}
-                            <div className="glass-card feature-card rounded-2xl p-6 flex flex-col items-center justify-center gap-3 group min-h-[110px]">
-                                <div className="flex items-center gap-1.5">
-                                    <div className="w-8 h-8 rounded-full flex items-center justify-center text-white font-black text-lg" style={{ background: "linear-gradient(135deg, #6d1ed4, #9b59b6)" }}>Z</div>
-                                    <span className="text-2xl font-black" style={{ color: "#6d1ed4" }}>elle</span>
-                                </div>
-                                <span className="text-xs font-semibold text-slate-400 uppercase tracking-widest">Zelle</span>
+                            <div className="glass-card feature-card rounded-2xl p-5 flex flex-col items-center justify-center gap-3 group min-h-[110px]">
+                                <svg viewBox="0 0 612 612" className="w-10 h-10" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="306" cy="306" r="306" fill="#6d1ed4" />
+                                    <path d="M377.6 197.3H234.4c-5.6 0-10.8 3.1-13.5 8l-8.3 15.3c-3.2 5.8-.3 12.9 5.9 14.7l131.2 38.8L216.5 414.5c-3.3 3.5-3.1 9.1.5 12.3l.2.2 18.3 16.6c3.7 3.4 9.4 3.2 12.9-.4l149.2-161.8c3.6-3.9 3.4-9.9-.4-13.6l-.4-.3-125.8-37.2h106.6c6 0 11.1-3.8 13-9.2l5.3-15c2.4-6.6-2.5-13.8-9.6-13.8H377.6Z" fill="#fff" />
+                                </svg>
+                                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Zelle</span>
                             </div>
 
-                            {/* Credit / Debit Card */}
-                            <div className="feature-card rounded-2xl p-6 flex flex-col items-center justify-center gap-3 group min-h-[110px] relative overflow-hidden" style={{ background: "linear-gradient(135deg, #748873, #5f7261)", boxShadow: "0 8px 32px rgba(116,136,115,0.25)" }}>
-                                <div className="absolute top-2 right-3 w-6 h-6 rounded-full opacity-20" style={{ background: "white" }} />
-                                <div className="absolute top-2 right-7 w-6 h-6 rounded-full opacity-30" style={{ background: "white" }} />
-                                <svg viewBox="0 0 32 24" className="h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <rect width="32" height="24" rx="3" fill="rgba(255,255,255,0.15)" />
-                                    <rect x="2" y="7" width="28" height="5" fill="rgba(255,255,255,0.3)" />
-                                    <rect x="3" y="16" width="8" height="2" rx="1" fill="rgba(255,255,255,0.5)" />
-                                    <rect x="13" y="16" width="5" height="2" rx="1" fill="rgba(255,255,255,0.5)" />
-                                    <rect x="3" y="3" width="5" height="3" rx="0.5" fill="rgba(255,215,0,0.8)" />
+                            {/* Visa */}
+                            <div className="glass-card feature-card rounded-2xl p-5 flex flex-col items-center justify-center gap-3 group min-h-[110px]">
+                                <svg viewBox="0 0 780 500" className="w-full max-w-[65px] h-auto" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M293.2 348.7l33.4-195.7h53.4l-33.4 195.7h-53.4z" fill="#1a1f71" />
+                                    <path d="M540.7 157.2c-10.6-4-27.2-8.3-47.9-8.3-52.8 0-90 26.6-90.2 64.7-.3 28.2 26.5 43.9 46.8 53.3 20.8 9.6 27.8 15.8 27.7 24.4-.1 13.2-16.6 19.2-32 19.2-21.4 0-32.7-3-50.3-10.2l-6.9-3.1-7.5 44c12.5 5.5 35.6 10.2 59.6 10.5 56.2 0 92.7-26.3 93.1-67 .2-22.3-14-39.3-44.8-53.3-18.6-9.1-30-15.1-29.9-24.3 0-8.1 9.7-16.8 30.5-16.8 17.4-.3 30 3.5 39.8 7.5l4.8 2.2 7.2-42.8z" fill="#1a1f71" />
+                                    <path d="M651.7 153h-41.3c-12.8 0-22.4 3.5-28 16.3l-79.4 179.4h56.2s9.2-24.1 11.3-29.4h68.6c1.6 6.9 6.5 29.4 6.5 29.4h49.7l-43.6-195.7zm-66 126.4c4.4-11.3 21.4-54.7 21.4-54.7-.3.5 4.4-11.4 7.1-18.8l3.6 17s10.3 47 12.4 56.5h-44.5z" fill="#1a1f71" />
+                                    <path d="M247.1 153l-52.3 133.4-5.6-27.2c-9.7-31.2-39.9-65-73.7-81.9l47.9 171.3h56.6l84.2-195.6h-57.1z" fill="#1a1f71" />
+                                    <path d="M146.9 153H60.3l-.7 4.2c67.1 16.2 111.5 55.4 129.9 102.4L171.1 170c-3.2-12.4-12.7-16.5-24.2-17z" fill="#f7a600" />
                                 </svg>
-                                <span className="text-xs font-semibold text-white/70 uppercase tracking-widest">Card</span>
+                                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Visa</span>
                             </div>
+
+                            {/* Mastercard */}
+                            <div className="glass-card feature-card rounded-2xl p-5 flex flex-col items-center justify-center gap-3 group min-h-[110px]">
+                                <svg viewBox="0 0 152.407 108" className="w-full max-w-[55px] h-auto" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="152.407" height="108" rx="8" fill="none" />
+                                    <circle cx="54.903" cy="54" r="34.9" fill="#eb001b" />
+                                    <circle cx="97.504" cy="54" r="34.9" fill="#f79e1b" />
+                                    <path d="M76.203 25.47a34.85 34.85 0 0 0-13.1 27.29c0 11.08 5.16 20.95 13.2 27.36a34.85 34.85 0 0 0 13.1-27.29c0-11.14-5.11-21.07-13.2-27.36z" fill="#ff5f00" />
+                                </svg>
+                                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Mastercard</span>
+                            </div>
+
                         </div>
 
                         {/* Disclaimer */}
